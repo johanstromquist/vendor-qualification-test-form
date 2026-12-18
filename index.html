@@ -22,26 +22,12 @@
 <p><strong>This is a fictional test form.</strong> Tessaril Pharmaceuticals does not exist. The form is published so that browser extensions that fill forms can be tested. Everything you type stays in this browser tab. The Submit button shows a summary on this page and sends nothing to any server.</p>
 </div>
 <div id="form-area">
-<nav class="toc" aria-label="Sections">
-<h2>Sections</h2>
-<ol>
-<li><a href="#sec-company">1. Company information</a></li>
-<li><a href="#sec-services">2. Services offered and therapeutic areas</a></li>
-<li><a href="#sec-qms">3. Quality management system</a></li>
-<li><a href="#sec-gxp">4. GxP compliance</a></li>
-<li><a href="#sec-systems">5. Data integrity and computerised systems</a></li>
-<li><a href="#sec-security">6. Information security and privacy</a></li>
-<li><a href="#sec-subcontractors">7. Subcontractors</a></li>
-<li><a href="#sec-continuity">8. Business continuity</a></li>
-<li><a href="#sec-financial">9. Financial stability</a></li>
-<li><a href="#sec-insurance">10. Insurance</a></li>
-<li><a href="#sec-coi">11. Conflicts of interest</a></li>
-<li><a href="#sec-references">12. References</a></li>
-<li><a href="#sec-signoff">13. Declaration and sign-off</a></li>
-</ol>
+<nav class="stepper" aria-label="Progress through the questionnaire">
+<p class="step-status" id="step-status" aria-live="polite"></p>
+<ol class="step-list" id="step-list"></ol>
 </nav>
 <p class="legend-note">Fields marked with an asterisk (<span class="req">*</span>) are required.</p>
-<form id="vq-form" method="post" action="#" autocomplete="on">
+<form id="vq-form" method="post" action="#" autocomplete="on" novalidate>
 <fieldset class="section" id="sec-company">
 <legend><span class="num">1.</span> Company information</legend>
 <p class="intro">Provide the details of the legal entity that would contract with Tessaril Pharmaceuticals.</p>
@@ -1207,8 +1193,11 @@
 </div>
 </div>
 </fieldset>
-<div class="actions">
-<button type="submit" class="btn primary" id="submit-btn">Submit questionnaire</button>
+<p class="page-error" id="page-error" role="alert" hidden></p>
+<div class="actions page-nav">
+<button type="button" class="btn secondary" id="prev-btn" hidden>Previous</button>
+<button type="button" class="btn primary" id="next-btn">Next</button>
+<button type="submit" class="btn primary" id="submit-btn" hidden>Submit questionnaire</button>
 <button type="reset" class="btn secondary" id="reset-btn">Clear form</button>
 </div>
 </form>

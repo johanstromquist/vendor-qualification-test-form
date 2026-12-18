@@ -1,5 +1,6 @@
 /* Vendor qualification test form.
- * Fictional form. No network requests are made: Submit builds a summary in the page only. */
+ * Fictional form. No network requests are made: Submit builds a summary in the page only.
+ * The form is shown one section (page) at a time. */
 (function () {
   'use strict';
 
@@ -112,7 +113,95 @@
     setTimeout(function () {
       updateFollowups();
       updateRequiredGroups();
+      showPage(0, false);
     }, 0);
+  });
+
+  /* ---- Pages: one section is shown at a time. Other sections are hidden, not removed,
+   * so typed values, added table rows and chosen files stay in place. ---- */
+
+  var pages = Array.prototype.slice.call(form.querySelectorAll('fieldset.section'));
+  var stepStatus = document.getElementById('step-status');
+  var stepList = document.getElementById('step-list');
+  var pageError = document.getElementById('page-error');
+  var prevBtn = document.getElementById('prev-btn');
+  var nextBtn = document.getElementById('next-btn');
+  var submitBtn = document.getElementById('submit-btn');
+  var current = 0;
+  var steps = [];
+
+  function pageName(page) {
+    var legend = page.querySelector(':scope > legend');
+    var copy = legend.cloneNode(true);
+    each(copy.querySelectorAll('.num'), function (n) {
+      n.parentNode.removeChild(n);
+    });
+    return text(copy);
+  }
+
+  pages.forEach(function (page, i) {
+    page.querySelector(':scope > legend').tabIndex = -1;
+    var li = document.createElement('li');
+    li.textContent = (i + 1) + '. ' + pageName(page);
+    stepList.appendChild(li);
+    steps.push(li);
+  });
+
+  function showPage(index, moveFocus) {
+    current = index;
+    pages.forEach(function (page, i) {
+      page.hidden = i !== current;
+    });
+    steps.forEach(function (li, i) {
+      li.className = i < current ? 'done' : (i === current ? 'current' : '');
+      if (i === current) {
+        li.setAttribute('aria-current', 'step');
+      } else {
+        li.removeAttribute('aria-current');
+      }
+    });
+    stepStatus.textContent = 'Step ' + (current + 1) + ' of ' + pages.length + ': ' + pageName(pages[current]);
+    prevBtn.hidden = current === 0;
+    nextBtn.hidden = current === pages.length - 1;
+    submitBtn.hidden = current !== pages.length - 1;
+    pageError.hidden = true;
+    pageError.textContent = '';
+    if (moveFocus) {
+      pages[current].querySelector(':scope > legend').focus({ preventScroll: true });
+      document.querySelector('.stepper').scrollIntoView();
+    }
+  }
+
+  /* Native validity of the controls on one page only. Reports and focuses the first invalid one. */
+  function pageIsValid(page) {
+    updateFollowups();
+    updateRequiredGroups();
+    var controls = page.querySelectorAll('input, select, textarea');
+    for (var i = 0; i < controls.length; i++) {
+      var c = controls[i];
+      if (c.willValidate && !c.validity.valid) {
+        var group = c.closest('fieldset.group');
+        var label = group ? group.querySelector(':scope > legend') : (c.labels && c.labels[0]);
+        pageError.textContent = (label ? labelText(label) + ': ' : '') + c.validationMessage;
+        pageError.hidden = false;
+        c.focus();
+        c.reportValidity();
+        return false;
+      }
+    }
+    return true;
+  }
+
+  prevBtn.addEventListener('click', function () {
+    if (current > 0) {
+      showPage(current - 1, true);
+    }
+  });
+
+  nextBtn.addEventListener('click', function () {
+    if (current < pages.length - 1 && pageIsValid(pages[current])) {
+      showPage(current + 1, true);
+    }
   });
 
   /* ---- Summary ---- */
@@ -184,7 +273,7 @@
       var list = el('dl', 'answers');
 
       each(section.querySelectorAll('.field, fieldset.group, table.repeatable'), function (item) {
-        if (item.closest('[hidden]')) { return; }
+        if (item.closest('.followup[hidden]')) { return; }
         var term = el('dt');
         var desc = el('dd');
         var value;
@@ -250,6 +339,14 @@
 
   form.addEventListener('submit', function (e) {
     e.preventDefault();
+    if (current < pages.length - 1) {
+      /* Enter pressed in a field on an earlier page: same as Next. */
+      nextBtn.click();
+      return;
+    }
+    if (!pageIsValid(pages[current])) {
+      return;
+    }
     buildSummary();
     formArea.hidden = true;
     summary.hidden = false;
@@ -269,4 +366,5 @@
 
   updateFollowups();
   updateRequiredGroups();
+  showPage(0, false);
 })();
