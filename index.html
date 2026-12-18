@@ -1,0 +1,1231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vendor Qualification Questionnaire - Tessaril Pharmaceuticals (fictional test form)</title>
+<meta name="description" content="A fictional vendor qualification questionnaire for testing form-filling browser extensions. It sends no data.">
+<link rel="stylesheet" href="style.css">
+<script src="app.js" defer></script>
+</head>
+<body>
+<header class="site-header">
+<div class="page">
+<p class="brand">Tessaril Pharmaceuticals</p>
+<h1>Vendor Qualification Questionnaire</h1>
+<p class="docref">Document TP-VQ-001, version 3.2, for contract research organisations and life-science consultancies</p>
+</div>
+</header>
+<main class="page">
+<div class="notice" role="note">
+<p><strong>This is a fictional test form.</strong> Tessaril Pharmaceuticals does not exist. The form is published so that browser extensions that fill forms can be tested. Everything you type stays in this browser tab. The Submit button shows a summary on this page and sends nothing to any server.</p>
+</div>
+<div id="form-area">
+<nav class="toc" aria-label="Sections">
+<h2>Sections</h2>
+<ol>
+<li><a href="#sec-company">1. Company information</a></li>
+<li><a href="#sec-services">2. Services offered and therapeutic areas</a></li>
+<li><a href="#sec-qms">3. Quality management system</a></li>
+<li><a href="#sec-gxp">4. GxP compliance</a></li>
+<li><a href="#sec-systems">5. Data integrity and computerised systems</a></li>
+<li><a href="#sec-security">6. Information security and privacy</a></li>
+<li><a href="#sec-subcontractors">7. Subcontractors</a></li>
+<li><a href="#sec-continuity">8. Business continuity</a></li>
+<li><a href="#sec-financial">9. Financial stability</a></li>
+<li><a href="#sec-insurance">10. Insurance</a></li>
+<li><a href="#sec-coi">11. Conflicts of interest</a></li>
+<li><a href="#sec-references">12. References</a></li>
+<li><a href="#sec-signoff">13. Declaration and sign-off</a></li>
+</ol>
+</nav>
+<p class="legend-note">Fields marked with an asterisk (<span class="req">*</span>) are required.</p>
+<form id="vq-form" method="post" action="#" autocomplete="on">
+<fieldset class="section" id="sec-company">
+<legend><span class="num">1.</span> Company information</legend>
+<p class="intro">Provide the details of the legal entity that would contract with Tessaril Pharmaceuticals.</p>
+<div class="grid">
+<div class="field">
+<label for="legal-name">Legal name of the company<span class="req" aria-hidden="true"> *</span></label>
+
+<input type="text" id="legal-name" name="legal_name" required autocomplete="organization">
+</div>
+<div class="field">
+<label for="trading-name">Trading name (if different)</label>
+
+<input type="text" id="trading-name" name="trading_name">
+</div>
+<div class="field">
+<label for="registration-number">Company registration number<span class="req" aria-hidden="true"> *</span></label>
+
+<input type="text" id="registration-number" name="registration_number" required>
+</div>
+<div class="field">
+<label for="vat-number">VAT or tax identification number</label>
+
+<input type="text" id="vat-number" name="vat_number">
+</div>
+<div class="field">
+<label for="incorporation-date">Date of incorporation<span class="req" aria-hidden="true"> *</span></label>
+
+<input type="date" id="incorporation-date" name="incorporation_date" required>
+</div>
+<div class="field">
+<label for="years-in-business">Years in business<span class="req" aria-hidden="true"> *</span></label>
+
+<input type="number" id="years-in-business" name="years_in_business" required min="0" max="300" step="1">
+</div>
+<div class="field wide">
+<label for="address-line1">Registered address, line 1<span class="req" aria-hidden="true"> *</span></label>
+
+<input type="text" id="address-line1" name="address_line1" required autocomplete="address-line1">
+</div>
+<div class="field wide">
+<label for="address-line2">Registered address, line 2</label>
+
+<input type="text" id="address-line2" name="address_line2" autocomplete="address-line2">
+</div>
+<div class="field">
+<label for="city">City<span class="req" aria-hidden="true"> *</span></label>
+
+<input type="text" id="city" name="city" required autocomplete="address-level2">
+</div>
+<div class="field">
+<label for="region">State or region</label>
+
+<input type="text" id="region" name="region" autocomplete="address-level1">
+</div>
+<div class="field">
+<label for="postal-code">Postal code<span class="req" aria-hidden="true"> *</span></label>
+
+<input type="text" id="postal-code" name="postal_code" required autocomplete="postal-code">
+</div>
+<div class="field">
+<label for="country">Country<span class="req" aria-hidden="true"> *</span></label>
+
+<select id="country" name="country" required autocomplete="country-name"><option value="">Select...</option><option value="Austria">Austria</option><option value="Belgium">Belgium</option><option value="Canada">Canada</option><option value="Czech Republic">Czech Republic</option><option value="Denmark">Denmark</option><option value="Finland">Finland</option><option value="France">France</option><option value="Germany">Germany</option><option value="India">India</option><option value="Ireland">Ireland</option><option value="Italy">Italy</option><option value="Japan">Japan</option><option value="Netherlands">Netherlands</option><option value="Norway">Norway</option><option value="Poland">Poland</option><option value="Singapore">Singapore</option><option value="Spain">Spain</option><option value="Sweden">Sweden</option><option value="Switzerland">Switzerland</option><option value="United Kingdom">United Kingdom</option><option value="United States">United States</option><option value="Other">Other</option></select>
+</div>
+<div class="field">
+<label for="website">Company website</label>
+
+<input type="url" id="website" name="website" autocomplete="url" placeholder="https://">
+</div>
+<div class="field">
+<label for="ownership-type">Ownership structure<span class="req" aria-hidden="true"> *</span></label>
+
+<select id="ownership-type" name="ownership_type" required><option value="">Select...</option><option value="Privately held">Privately held</option><option value="Publicly listed">Publicly listed</option><option value="Subsidiary of a larger group">Subsidiary of a larger group</option><option value="Private equity owned">Private equity owned</option><option value="Partnership">Partnership</option><option value="Other">Other</option></select>
+</div>
+<fieldset class="group yesno wide">
+<legend>Is the company part of a larger group or owned by a parent company?<span class="req" aria-hidden="true"> *</span></legend>
+
+<div class="options">
+<label class="opt" for="part-of-group-yes"><input type="radio" id="part-of-group-yes" name="part_of_group" value="yes" required> Yes</label>
+<label class="opt" for="part-of-group-no"><input type="radio" id="part-of-group-no" name="part_of_group" value="no" required> No</label>
+</div>
+<div class="followup" data-depends-on="part_of_group" data-depends-value="yes" hidden>
+<div class="field">
+<label for="part-of-group-detail">If yes, describe the parent company, its country and the percentage of ownership<span class="req" aria-hidden="true"> *</span></label>
+<textarea id="part-of-group-detail" name="part_of_group_detail" rows="4" disabled data-req></textarea>
+</div>
+</div>
+</fieldset>
+<div class="field">
+<label for="employees-total">Total number of employees (full-time equivalents)<span class="req" aria-hidden="true"> *</span></label>
+
+<input type="number" id="employees-total" name="employees_total" required min="1" step="1">
+</div>
+<div class="field">
+<label for="size-band">Company size band<span class="req" aria-hidden="true"> *</span></label>
+
+<select id="size-band" name="size_band" required><option value="">Select...</option><option value="1 to 10">1 to 10</option><option value="11 to 50">11 to 50</option><option value="51 to 200">51 to 200</option><option value="201 to 1,000">201 to 1,000</option><option value="More than 1,000">More than 1,000</option></select>
+</div>
+<div class="field">
+<label for="employees-quality">Of which in quality assurance</label>
+
+<input type="number" id="employees-quality" name="employees_quality" min="0" step="1">
+</div>
+<div class="field">
+<label for="sites-count">Number of operating sites</label>
+
+<input type="number" id="sites-count" name="sites_count" min="1" step="1">
+</div>
+<div class="field wide">
+<label for="company-overview">Brief description of the company, its history and its main activities<span class="req" aria-hidden="true"> *</span></label>
+
+<textarea id="company-overview" name="company_overview" rows="6" required></textarea>
+</div>
+<div class="field">
+<label for="contact-name">Primary contact for this questionnaire<span class="req" aria-hidden="true"> *</span></label>
+
+<input type="text" id="contact-name" name="contact_name" required autocomplete="name">
+</div>
+<div class="field">
+<label for="contact-email">Contact email<span class="req" aria-hidden="true"> *</span></label>
+
+<input type="email" id="contact-email" name="contact_email" required autocomplete="email">
+</div>
+<div class="field">
+<label for="contact-phone">Contact telephone</label>
+
+<input type="tel" id="contact-phone" name="contact_phone" autocomplete="tel">
+</div>
+<div class="repeatable-block wide">
+<div class="table-wrap">
+<table class="repeatable" id="tbl-personnel" data-key="personnel" data-initial="1">
+<caption>Key personnel</caption>
+<thead><tr><th scope="col" class="col-num">No.</th><th scope="col">Full name<span class="req" aria-hidden="true"> *</span></th><th scope="col">Function</th><th scope="col">Job title</th><th scope="col">Years of experience</th><th scope="col">Email</th><th scope="col">Last GCP training</th><th scope="col" class="col-actions"><span class="sr-only">Actions</span></th></tr></thead>
+<tbody></tbody>
+</table>
+<template id="tpl-personnel">
+<tr><td class="col-num"><span class="rownum"></span></td><td><label class="sr-only" for="personnel-{i}-full-name">Full name</label><input type="text" id="personnel-{i}-full-name" name="personnel[{i}][full_name]" required></td><td><label class="sr-only" for="personnel-{i}-function">Function</label><select id="personnel-{i}-function" name="personnel[{i}][function]"><option value=""></option><option value="Executive management">Executive management</option><option value="Quality assurance">Quality assurance</option><option value="Clinical operations">Clinical operations</option><option value="Data management">Data management</option><option value="Regulatory affairs">Regulatory affairs</option><option value="Pharmacovigilance">Pharmacovigilance</option><option value="IT and security">IT and security</option><option value="Other">Other</option></select></td><td><label class="sr-only" for="personnel-{i}-job-title">Job title</label><input type="text" id="personnel-{i}-job-title" name="personnel[{i}][job_title]"></td><td><label class="sr-only" for="personnel-{i}-years-experience">Years of experience</label><input type="number" id="personnel-{i}-years-experience" name="personnel[{i}][years_experience]" min="0" max="60"></td><td><label class="sr-only" for="personnel-{i}-email">Email</label><input type="email" id="personnel-{i}-email" name="personnel[{i}][email]"></td><td><label class="sr-only" for="personnel-{i}-gcp-training">Last GCP training</label><input type="date" id="personnel-{i}-gcp-training" name="personnel[{i}][gcp_training]"></td><td class="col-actions"><button type="button" class="btn small" data-remove-row aria-label="Remove this row">Remove</button></td></tr>
+</template>
+</div>
+<p class="hint">List the people who would be responsible for the services, including the head of quality.</p>
+<p><button type="button" class="btn secondary" data-add-row="personnel">Add person</button></p>
+</div>
+</div>
+</fieldset>
+<fieldset class="section" id="sec-services">
+<legend><span class="num">2.</span> Services offered and therapeutic areas</legend>
+<p class="intro">Describe the services you would provide and your experience.</p>
+<div class="grid">
+<fieldset class="group wide" data-required-group>
+<legend>Services offered<span class="req" aria-hidden="true"> *</span></legend>
+<p class="hint">Select all that apply.</p>
+<div class="options">
+<label class="opt" for="services-clinical-operations"><input type="checkbox" id="services-clinical-operations" name="services" value="clinical_operations"> Clinical operations and monitoring</label>
+<label class="opt" for="services-data-management"><input type="checkbox" id="services-data-management" name="services" value="data_management"> Data management</label>
+<label class="opt" for="services-biostatistics"><input type="checkbox" id="services-biostatistics" name="services" value="biostatistics"> Biostatistics and programming</label>
+<label class="opt" for="services-medical-writing"><input type="checkbox" id="services-medical-writing" name="services" value="medical_writing"> Medical writing</label>
+<label class="opt" for="services-regulatory"><input type="checkbox" id="services-regulatory" name="services" value="regulatory"> Regulatory affairs</label>
+<label class="opt" for="services-pharmacovigilance"><input type="checkbox" id="services-pharmacovigilance" name="services" value="pharmacovigilance"> Pharmacovigilance and drug safety</label>
+<label class="opt" for="services-qa-consulting"><input type="checkbox" id="services-qa-consulting" name="services" value="qa_consulting"> Quality assurance consulting</label>
+<label class="opt" for="services-laboratory"><input type="checkbox" id="services-laboratory" name="services" value="laboratory"> Laboratory and bioanalytical services</label>
+<label class="opt" for="services-cmc"><input type="checkbox" id="services-cmc" name="services" value="cmc"> Manufacturing and CMC consulting</label>
+<label class="opt" for="services-project-management"><input type="checkbox" id="services-project-management" name="services" value="project_management"> Project management</label>
+<label class="opt" for="services-other"><input type="checkbox" id="services-other" name="services" value="other"> Other</label>
+</div>
+</fieldset>
+<div class="field">
+<label for="services-other-text">Other services (please specify)</label>
+
+<input type="text" id="services-other-text" name="services_other_text">
+</div>
+<fieldset class="group wide">
+<legend>Therapeutic areas with experience in the last five years</legend>
+<p class="hint">Select all that apply.</p>
+<div class="options">
+<label class="opt" for="therapeutic-areas-oncology"><input type="checkbox" id="therapeutic-areas-oncology" name="therapeutic_areas" value="oncology"> Oncology</label>
+<label class="opt" for="therapeutic-areas-cardiovascular"><input type="checkbox" id="therapeutic-areas-cardiovascular" name="therapeutic_areas" value="cardiovascular"> Cardiovascular</label>
+<label class="opt" for="therapeutic-areas-cns"><input type="checkbox" id="therapeutic-areas-cns" name="therapeutic_areas" value="cns"> Central nervous system</label>
+<label class="opt" for="therapeutic-areas-infectious"><input type="checkbox" id="therapeutic-areas-infectious" name="therapeutic_areas" value="infectious"> Infectious diseases</label>
+<label class="opt" for="therapeutic-areas-immunology"><input type="checkbox" id="therapeutic-areas-immunology" name="therapeutic_areas" value="immunology"> Immunology and inflammation</label>
+<label class="opt" for="therapeutic-areas-metabolic"><input type="checkbox" id="therapeutic-areas-metabolic" name="therapeutic_areas" value="metabolic"> Metabolic and endocrine</label>
+<label class="opt" for="therapeutic-areas-rare"><input type="checkbox" id="therapeutic-areas-rare" name="therapeutic_areas" value="rare"> Rare diseases</label>
+<label class="opt" for="therapeutic-areas-respiratory"><input type="checkbox" id="therapeutic-areas-respiratory" name="therapeutic_areas" value="respiratory"> Respiratory</label>
+<label class="opt" for="therapeutic-areas-dermatology"><input type="checkbox" id="therapeutic-areas-dermatology" name="therapeutic_areas" value="dermatology"> Dermatology</label>
+<label class="opt" for="therapeutic-areas-vaccines"><input type="checkbox" id="therapeutic-areas-vaccines" name="therapeutic_areas" value="vaccines"> Vaccines</label>
+<label class="opt" for="therapeutic-areas-cgt"><input type="checkbox" id="therapeutic-areas-cgt" name="therapeutic_areas" value="cgt"> Cell and gene therapy</label>
+</div>
+</fieldset>
+<fieldset class="group wide">
+<legend>Study phases supported</legend>
+
+<div class="options">
+<label class="opt" for="trial-phases-phase1"><input type="checkbox" id="trial-phases-phase1" name="trial_phases" value="phase1"> Phase I</label>
+<label class="opt" for="trial-phases-phase2"><input type="checkbox" id="trial-phases-phase2" name="trial_phases" value="phase2"> Phase II</label>
+<label class="opt" for="trial-phases-phase3"><input type="checkbox" id="trial-phases-phase3" name="trial_phases" value="phase3"> Phase III</label>
+<label class="opt" for="trial-phases-phase4"><input type="checkbox" id="trial-phases-phase4" name="trial_phases" value="phase4"> Phase IV</label>
+<label class="opt" for="trial-phases-observational"><input type="checkbox" id="trial-phases-observational" name="trial_phases" value="observational"> Observational or registry</label>
+</div>
+</fieldset>
+<div class="field">
+<label for="regions">Regions where you have operated</label>
+<p class="hint" id="regions-hint">Hold Ctrl or Command to select more than one.</p>
+<select id="regions" name="regions" multiple size="5" aria-describedby="regions-hint"><option value="Europe">Europe</option><option value="North America">North America</option><option value="Latin America">Latin America</option><option value="Asia-Pacific">Asia-Pacific</option><option value="Middle East and Africa">Middle East and Africa</option></select>
+</div>
+<div class="field">
+<label for="primary-regulator">Main regulatory authority you work with</label>
+<p class="hint" id="primary-regulator-hint">Choose from the list or type your own.</p>
+<input type="text" id="primary-regulator" name="primary_regulator" aria-describedby="primary-regulator-hint" list="regulators">
+</div>
+<datalist id="regulators"><option value="European Medicines Agency"><option value="U.S. Food and Drug Administration"><option value="UK Medicines and Healthcare products Regulatory Agency"><option value="Pharmaceuticals and Medical Devices Agency, Japan"><option value="Health Canada"><option value="Swissmedic"></datalist>
+<div class="field">
+<label for="studies-last-3y">Studies supported in the last three years</label>
+
+<input type="number" id="studies-last-3y" name="studies_last_3y" min="0" step="1">
+</div>
+<div class="field">
+<label for="largest-study">Largest study by number of participants</label>
+
+<input type="number" id="largest-study" name="largest_study" min="0" step="1">
+</div>
+<fieldset class="group yesno wide">
+<legend>Do you have experience with paediatric studies?</legend>
+
+<div class="options">
+<label class="opt" for="paediatric-experience-yes"><input type="radio" id="paediatric-experience-yes" name="paediatric_experience" value="yes"> Yes</label>
+<label class="opt" for="paediatric-experience-no"><input type="radio" id="paediatric-experience-no" name="paediatric_experience" value="no"> No</label>
+</div>
+<div class="followup" data-depends-on="paediatric_experience" data-depends-value="yes" hidden>
+<div class="field">
+<label for="paediatric-experience-detail">If yes, describe the studies and age groups<span class="req" aria-hidden="true"> *</span></label>
+<textarea id="paediatric-experience-detail" name="paediatric_experience_detail" rows="4" disabled data-req></textarea>
+</div>
+</div>
+</fieldset>
+<div class="field wide">
+<label for="services-description">Describe the services you propose to provide to Tessaril Pharmaceuticals<span class="req" aria-hidden="true"> *</span></label>
+
+<textarea id="services-description" name="services_description" rows="7" required></textarea>
+</div>
+<div class="field wide">
+<label for="capability-statement">Capability statement or company brochure</label>
+<p class="hint" id="capability-statement-hint">PDF or Word document. File names only are shown on the summary page.</p>
+<input type="file" id="capability-statement" name="capability_statement" accept=".pdf,.doc,.docx" aria-describedby="capability-statement-hint">
+</div>
+</div>
+</fieldset>
+<fieldset class="section" id="sec-qms">
+<legend><span class="num">3.</span> Quality management system</legend>
+<p class="intro">Describe your quality system, procedures and inspection history.</p>
+<div class="grid">
+<fieldset class="group yesno wide">
+<legend>Does the company operate a documented quality management system (QMS)?<span class="req" aria-hidden="true"> *</span></legend>
+
+<div class="options">
+<label class="opt" for="qms-documented-yes"><input type="radio" id="qms-documented-yes" name="qms_documented" value="yes" required> Yes</label>
+<label class="opt" for="qms-documented-no"><input type="radio" id="qms-documented-no" name="qms_documented" value="no" required> No</label>
+</div>
+<div class="followup" data-depends-on="qms_documented" data-depends-value="yes" hidden>
+<div class="field">
+<label for="qms-documented-detail">If yes, describe the QMS, who owns it and how often management reviews it<span class="req" aria-hidden="true"> *</span></label>
+<textarea id="qms-documented-detail" name="qms_documented_detail" rows="4" disabled data-req></textarea>
+</div>
+</div>
+</fieldset>
+<div class="field">
+<label for="qms-standard">Main standard the QMS is based on</label>
+
+<select id="qms-standard" name="qms_standard"><option value="">Select...</option><option value="ISO 9001:2015">ISO 9001:2015</option><option value="ICH Q10">ICH Q10</option><option value="Sponsor-specific requirements">Sponsor-specific requirements</option><option value="Own documented system">Own documented system</option><option value="None">None</option></select>
+</div>
+<div class="field wide">
+<label for="qms-overview">Overview of the quality system structure and responsibilities</label>
+
+<textarea id="qms-overview" name="qms_overview" rows="5"></textarea>
+</div>
+<div class="field">
+<label for="sop-count">Number of effective SOPs<span class="req" aria-hidden="true"> *</span></label>
+
+<input type="number" id="sop-count" name="sop_count" required min="0" step="1">
+</div>
+<div class="field">
+<label for="sop-review-cycle">SOP periodic review cycle</label>
+
+<select id="sop-review-cycle" name="sop_review_cycle"><option value="">Select...</option><option value="Every year">Every year</option><option value="Every two years">Every two years</option><option value="Every three years">Every three years</option><option value="When changes occur">When changes occur</option></select>
+</div>
+<div class="field">
+<label for="sop-last-review">Date of last full SOP index review</label>
+
+<input type="date" id="sop-last-review" name="sop_last_review">
+</div>
+<div class="field wide">
+<label for="sop-list">Titles of the main SOPs</label>
+<p class="hint" id="sop-list-hint">One title per line.</p>
+<textarea id="sop-list" name="sop_list" rows="6" aria-describedby="sop-list-hint"></textarea>
+</div>
+<div class="field wide">
+<label for="sop-index">SOP index</label>
+<p class="hint" id="sop-index-hint">Optional. Upload the full index of SOPs.</p>
+<input type="file" id="sop-index" name="sop_index" accept=".pdf,.xls,.xlsx,.csv,.doc,.docx" aria-describedby="sop-index-hint">
+</div>
+<fieldset class="group yesno wide">
+<legend>Is there a documented corrective and preventive action (CAPA) process?<span class="req" aria-hidden="true"> *</span></legend>
+
+<div class="options">
+<label class="opt" for="capa-process-yes"><input type="radio" id="capa-process-yes" name="capa_process" value="yes" required> Yes</label>
+<label class="opt" for="capa-process-no"><input type="radio" id="capa-process-no" name="capa_process" value="no" required> No</label>
+</div>
+<div class="followup" data-depends-on="capa_process" data-depends-value="yes" hidden>
+<div class="field">
+<label for="capa-process-detail">If yes, describe how CAPAs are raised, risk-assessed, tracked and checked for effectiveness<span class="req" aria-hidden="true"> *</span></label>
+<textarea id="capa-process-detail" name="capa_process_detail" rows="4" disabled data-req></textarea>
+</div>
+</div>
+</fieldset>
+<div class="field">
+<label for="capa-closure-days">Average time to close a CAPA (days)</label>
+
+<input type="number" id="capa-closure-days" name="capa_closure_days" min="0" step="1">
+</div>
+<div class="field">
+<label for="deviation-classification">Deviation classification scheme</label>
+
+<select id="deviation-classification" name="deviation_classification"><option value="">Select...</option><option value="Critical, major and minor">Critical, major and minor</option><option value="Critical and non-critical">Critical and non-critical</option><option value="Risk score based">Risk score based</option><option value="No classification">No classification</option></select>
+</div>
+<div class="field wide">
+<label for="deviation-process">Describe how deviations are reported, investigated, classified and closed<span class="req" aria-hidden="true"> *</span></label>
+
+<textarea id="deviation-process" name="deviation_process" rows="5" required></textarea>
+</div>
+<div class="repeatable-block wide">
+<div class="table-wrap">
+<table class="repeatable" id="tbl-audits" data-key="audits" data-initial="1">
+<caption>Audit history, last five years</caption>
+<thead><tr><th scope="col" class="col-num">No.</th><th scope="col">Audit date</th><th scope="col">Audit type</th><th scope="col">Auditing organisation</th><th scope="col">Scope</th><th scope="col">Critical findings</th><th scope="col">Major findings</th><th scope="col">Status</th><th scope="col" class="col-actions"><span class="sr-only">Actions</span></th></tr></thead>
+<tbody></tbody>
+</table>
+<template id="tpl-audits">
+<tr><td class="col-num"><span class="rownum"></span></td><td><label class="sr-only" for="audits-{i}-audit-date">Audit date</label><input type="date" id="audits-{i}-audit-date" name="audits[{i}][audit_date]"></td><td><label class="sr-only" for="audits-{i}-audit-type">Audit type</label><select id="audits-{i}-audit-type" name="audits[{i}][audit_type]"><option value=""></option><option value="Sponsor audit">Sponsor audit</option><option value="Certification audit">Certification audit</option><option value="Regulatory inspection">Regulatory inspection</option><option value="Internal audit">Internal audit</option><option value="Other">Other</option></select></td><td><label class="sr-only" for="audits-{i}-auditor">Auditing organisation</label><input type="text" id="audits-{i}-auditor" name="audits[{i}][auditor]"></td><td><label class="sr-only" for="audits-{i}-scope">Scope</label><input type="text" id="audits-{i}-scope" name="audits[{i}][scope]"></td><td><label class="sr-only" for="audits-{i}-critical">Critical findings</label><input type="number" id="audits-{i}-critical" name="audits[{i}][critical]" min="0"></td><td><label class="sr-only" for="audits-{i}-major">Major findings</label><input type="number" id="audits-{i}-major" name="audits[{i}][major]" min="0"></td><td><label class="sr-only" for="audits-{i}-status">Status</label><select id="audits-{i}-status" name="audits[{i}][status]"><option value=""></option><option value="All findings closed">All findings closed</option><option value="CAPAs in progress">CAPAs in progress</option><option value="Open findings">Open findings</option></select></td><td class="col-actions"><button type="button" class="btn small" data-remove-row aria-label="Remove this row">Remove</button></td></tr>
+</template>
+</div>
+<p class="hint">Include sponsor audits, certification audits and internal audits.</p>
+<p><button type="button" class="btn secondary" data-add-row="audits">Add audit</button></p>
+</div>
+<fieldset class="group yesno wide">
+<legend>Has the company been inspected by a regulatory authority in the last five years?<span class="req" aria-hidden="true"> *</span></legend>
+
+<div class="options">
+<label class="opt" for="inspected-yes"><input type="radio" id="inspected-yes" name="inspected" value="yes" required> Yes</label>
+<label class="opt" for="inspected-no"><input type="radio" id="inspected-no" name="inspected" value="no" required> No</label>
+</div>
+<div class="followup" data-depends-on="inspected" data-depends-value="yes" hidden>
+<div class="field">
+<label for="inspected-detail">If yes, list the authorities, dates and outcomes<span class="req" aria-hidden="true"> *</span></label>
+<textarea id="inspected-detail" name="inspected_detail" rows="4" disabled data-req></textarea>
+</div>
+</div>
+</fieldset>
+<fieldset class="group yesno wide">
+<legend>Has the company received an FDA Form 483, a warning letter, a statement of non-compliance or an equivalent notice?<span class="req" aria-hidden="true"> *</span></legend>
+
+<div class="options">
+<label class="opt" for="warning-letters-yes"><input type="radio" id="warning-letters-yes" name="warning_letters" value="yes" required> Yes</label>
+<label class="opt" for="warning-letters-no"><input type="radio" id="warning-letters-no" name="warning_letters" value="no" required> No</label>
+</div>
+<div class="followup" data-depends-on="warning_letters" data-depends-value="yes" hidden>
+<div class="field">
+<label for="warning-letters-detail">If yes, describe the findings and the corrective actions taken<span class="req" aria-hidden="true"> *</span></label>
+<textarea id="warning-letters-detail" name="warning_letters_detail" rows="4" disabled data-req></textarea>
+</div>
+</div>
+</fieldset>
+<div class="field wide">
+<label for="audit-report">Most recent audit report or summary</label>
+<p class="hint" id="audit-report-hint">You can attach more than one file.</p>
+<input type="file" id="audit-report" name="audit_report" accept=".pdf,.doc,.docx" multiple aria-describedby="audit-report-hint">
+</div>
+</div>
+</fieldset>
+<fieldset class="section" id="sec-gxp">
+<legend><span class="num">4.</span> GxP compliance</legend>
+<p class="intro">Explain which good practice regulations apply to your work and how you keep staff trained.</p>
+<div class="grid">
+<fieldset class="group wide" data-required-group>
+<legend>Regulations that apply to the services you offer<span class="req" aria-hidden="true"> *</span></legend>
+
+<div class="options">
+<label class="opt" for="gxp-scope-gcp"><input type="checkbox" id="gxp-scope-gcp" name="gxp_scope" value="gcp"> GCP (Good Clinical Practice)</label>
+<label class="opt" for="gxp-scope-gvp"><input type="checkbox" id="gxp-scope-gvp" name="gxp_scope" value="gvp"> GVP (Good Pharmacovigilance Practice)</label>
+<label class="opt" for="gxp-scope-gmp"><input type="checkbox" id="gxp-scope-gmp" name="gxp_scope" value="gmp"> GMP (Good Manufacturing Practice)</label>
+<label class="opt" for="gxp-scope-glp"><input type="checkbox" id="gxp-scope-glp" name="gxp_scope" value="glp"> GLP (Good Laboratory Practice)</label>
+<label class="opt" for="gxp-scope-gdp"><input type="checkbox" id="gxp-scope-gdp" name="gxp_scope" value="gdp"> GDP (Good Distribution Practice)</label>
+</div>
+</fieldset>
+<div class="field">
+<label for="gcp-version">ICH E6 version your SOPs follow</label>
+
+<select id="gcp-version" name="gcp_version"><option value="">Select...</option><option value="ICH E6(R2)">ICH E6(R2)</option><option value="ICH E6(R3)">ICH E6(R3)</option><option value="Transition in progress">Transition in progress</option><option value="Not applicable">Not applicable</option></select>
+</div>
+<fieldset class="group yesno wide">
+<legend>Are all clinical activities performed in line with ICH GCP and applicable local regulations?<span class="req" aria-hidden="true"> *</span></legend>
+
+<div class="options">
+<label class="opt" for="gcp-compliant-yes"><input type="radio" id="gcp-compliant-yes" name="gcp_compliant" value="yes" required> Yes</label>
+<label class="opt" for="gcp-compliant-no"><input type="radio" id="gcp-compliant-no" name="gcp_compliant" value="no" required> No</label>
+</div>
+<div class="followup" data-depends-on="gcp_compliant" data-depends-value="yes" hidden>
+<div class="field">
+<label for="gcp-compliant-detail">If yes, describe how compliance is monitored<span class="req" aria-hidden="true"> *</span></label>
+<textarea id="gcp-compliant-detail" name="gcp_compliant_detail" rows="4" disabled data-req></textarea>
+</div>
+</div>
+</fieldset>
+<fieldset class="group yesno wide">
+<legend>Do you perform pharmacovigilance activities under EU GVP modules or equivalent?</legend>
+
+<div class="options">
+<label class="opt" for="gvp-system-yes"><input type="radio" id="gvp-system-yes" name="gvp_system" value="yes"> Yes</label>
+<label class="opt" for="gvp-system-no"><input type="radio" id="gvp-system-no" name="gvp_system" value="no"> No</label>
+</div>
+<div class="followup" data-depends-on="gvp_system" data-depends-value="yes" hidden>
+<div class="field">
+<label for="gvp-system-detail">If yes, describe the pharmacovigilance system and the safety database used<span class="req" aria-hidden="true"> *</span></label>
+<textarea id="gvp-system-detail" name="gvp_system_detail" rows="4" disabled data-req></textarea>
+</div>
+</div>
+</fieldset>
+<fieldset class="group yesno wide">
+<legend>Does the company perform or oversee GMP activities?</legend>
+
+<div class="options">
+<label class="opt" for="gmp-activities-yes"><input type="radio" id="gmp-activities-yes" name="gmp_activities" value="yes"> Yes</label>
+<label class="opt" for="gmp-activities-no"><input type="radio" id="gmp-activities-no" name="gmp_activities" value="no"> No</label>
+</div>
+<div class="followup" data-depends-on="gmp_activities" data-depends-value="yes" hidden>
+<div class="field">
+<label for="gmp-activities-detail">If yes, describe the activities and the licences held<span class="req" aria-hidden="true"> *</span></label>
+<textarea id="gmp-activities-detail" name="gmp_activities_detail" rows="4" disabled data-req></textarea>
+</div>
+</div>
+</fieldset>
+<fieldset class="group yesno wide">
+<legend>Are training records kept for all staff who perform GxP activities?<span class="req" aria-hidden="true"> *</span></legend>
+
+<div class="options">
+<label class="opt" for="training-records-yes"><input type="radio" id="training-records-yes" name="training_records" value="yes" required> Yes</label>
+<label class="opt" for="training-records-no"><input type="radio" id="training-records-no" name="training_records" value="no" required> No</label>
+</div>
+<div class="followup" data-depends-on="training_records" data-depends-value="yes" hidden>
+<div class="field">
+<label for="training-records-detail">If yes, describe where the records are kept and how long they are retained<span class="req" aria-hidden="true"> *</span></label>
+<textarea id="training-records-detail" name="training_records_detail" rows="4" disabled data-req></textarea>
+</div>
+</div>
+</fieldset>
+<div class="field">
+<label for="training-frequency">GxP refresher training frequency<span class="req" aria-hidden="true"> *</span></label>
+
+<select id="training-frequency" name="training_frequency" required><option value="">Select...</option><option value="Every six months">Every six months</option><option value="Every year">Every year</option><option value="Every two years">Every two years</option><option value="On change only">On change only</option></select>
+</div>
+<div class="field">
+<label for="training-retention">Training record retention (years)</label>
+
+<input type="number" id="training-retention" name="training_retention" min="0" step="1">
+</div>
+<div class="field">
+<label for="last-gxp-training">Date of last company-wide GxP training</label>
+
+<input type="date" id="last-gxp-training" name="last_gxp_training">
+</div>
+<div class="field wide">
+<label for="training-matrix">Training matrix</label>
+<p class="hint" id="training-matrix-hint">Optional.</p>
+<input type="file" id="training-matrix" name="training_matrix" accept=".pdf,.xls,.xlsx,.csv" aria-describedby="training-matrix-hint">
+</div>
+</div>
+</fieldset>
+<fieldset class="section" id="sec-systems">
+<legend><span class="num">5.</span> Data integrity and computerised systems</legend>
+<p class="intro">Describe the controls on the electronic systems that hold regulated data.</p>
+<div class="grid">
+<fieldset class="group yesno wide">
+<legend>Are the computerised systems used for regulated activities compliant with 21 CFR Part 11?<span class="req" aria-hidden="true"> *</span></legend>
+
+<div class="options">
+<label class="opt" for="part11-yes"><input type="radio" id="part11-yes" name="part11" value="yes" required> Yes</label>
+<label class="opt" for="part11-no"><input type="radio" id="part11-no" name="part11" value="no" required> No</label>
+</div>
+<div class="followup" data-depends-on="part11" data-depends-value="yes" hidden>
+<div class="field">
+<label for="part11-detail">If yes, describe how compliance is assessed and documented<span class="req" aria-hidden="true"> *</span></label>
+<textarea id="part11-detail" name="part11_detail" rows="4" disabled data-req></textarea>
+</div>
+</div>
+</fieldset>
+<fieldset class="group yesno wide">
+<legend>Are the computerised systems compliant with EU GMP Annex 11?<span class="req" aria-hidden="true"> *</span></legend>
+
+<div class="options">
+<label class="opt" for="annex11-yes"><input type="radio" id="annex11-yes" name="annex11" value="yes" required> Yes</label>
+<label class="opt" for="annex11-no"><input type="radio" id="annex11-no" name="annex11" value="no" required> No</label>
+</div>
+<div class="followup" data-depends-on="annex11" data-depends-value="yes" hidden>
+<div class="field">
+<label for="annex11-detail">If yes, describe how compliance is assessed and documented<span class="req" aria-hidden="true"> *</span></label>
+<textarea id="annex11-detail" name="annex11_detail" rows="4" disabled data-req></textarea>
+</div>
+</div>
+</fieldset>
+<fieldset class="group yesno wide">
+<legend>Do the systems keep secure, computer-generated, time-stamped audit trails?<span class="req" aria-hidden="true"> *</span></legend>
+
+<div class="options">
+<label class="opt" for="audit-trail-yes"><input type="radio" id="audit-trail-yes" name="audit_trail" value="yes" required> Yes</label>
+<label class="opt" for="audit-trail-no"><input type="radio" id="audit-trail-no" name="audit_trail" value="no" required> No</label>
+</div>
+<div class="followup" data-depends-on="audit_trail" data-depends-value="yes" hidden>
+<div class="field">
+<label for="audit-trail-detail">If yes, describe how often audit trails are reviewed and by whom<span class="req" aria-hidden="true"> *</span></label>
+<textarea id="audit-trail-detail" name="audit_trail_detail" rows="4" disabled data-req></textarea>
+</div>
+</div>
+</fieldset>
+<fieldset class="group wide">
+<legend>Data integrity controls in place</legend>
+
+<div class="options">
+<label class="opt" for="di-controls-unique-ids"><input type="checkbox" id="di-controls-unique-ids" name="di_controls" value="unique_ids"> Unique user identifiers</label>
+<label class="opt" for="di-controls-rbac"><input type="checkbox" id="di-controls-rbac" name="di_controls" value="rbac"> Role-based access</label>
+<label class="opt" for="di-controls-audit-trails"><input type="checkbox" id="di-controls-audit-trails" name="di_controls" value="audit_trails"> Audit trails</label>
+<label class="opt" for="di-controls-esignatures"><input type="checkbox" id="di-controls-esignatures" name="di_controls" value="esignatures"> Electronic signatures</label>
+<label class="opt" for="di-controls-access-review"><input type="checkbox" id="di-controls-access-review" name="di_controls" value="access_review"> Periodic access review</label>
+<label class="opt" for="di-controls-backup-test"><input type="checkbox" id="di-controls-backup-test" name="di_controls" value="backup_test"> Backup and restore testing</label>
+<label class="opt" for="di-controls-archiving"><input type="checkbox" id="di-controls-archiving" name="di_controls" value="archiving"> Long-term archiving</label>
+</div>
+</fieldset>
+<div class="field">
+<label for="csv-approach">Computerised system validation approach<span class="req" aria-hidden="true"> *</span></label>
+
+<select id="csv-approach" name="csv_approach" required><option value="">Select...</option><option value="Risk-based (GAMP 5)">Risk-based (GAMP 5)</option><option value="Full validation of every system">Full validation of every system</option><option value="Vendor documentation only">Vendor documentation only</option><option value="No formal validation">No formal validation</option></select>
+</div>
+<div class="field">
+<label for="systems-count">Number of validated GxP systems</label>
+
+<input type="number" id="systems-count" name="systems_count" min="0" step="1">
+</div>
+<div class="field">
+<label for="last-validation">Date of last system validation</label>
+
+<input type="date" id="last-validation" name="last_validation">
+</div>
+<fieldset class="group yesno wide">
+<legend>Is there a data integrity policy based on the ALCOA+ principles?</legend>
+
+<div class="options">
+<label class="opt" for="alcoa-policy-yes"><input type="radio" id="alcoa-policy-yes" name="alcoa_policy" value="yes"> Yes</label>
+<label class="opt" for="alcoa-policy-no"><input type="radio" id="alcoa-policy-no" name="alcoa_policy" value="no"> No</label>
+</div>
+<div class="followup" data-depends-on="alcoa_policy" data-depends-value="yes" hidden>
+<div class="field">
+<label for="alcoa-policy-detail">If yes, give the document number and the date of the current version<span class="req" aria-hidden="true"> *</span></label>
+<input type="text" id="alcoa-policy-detail" name="alcoa_policy_detail" disabled data-req>
+</div>
+</div>
+</fieldset>
+<div class="field wide">
+<label for="systems-list">Main GxP systems (for example CTMS, EDC, eTMF, QMS, safety database)</label>
+<p class="hint" id="systems-list-hint">Give the system name, vendor and version, one system per line.</p>
+<textarea id="systems-list" name="systems_list" rows="6" aria-describedby="systems-list-hint"></textarea>
+</div>
+<div class="field wide">
+<label for="validation-summary">Validation summary report</label>
+<p class="hint" id="validation-summary-hint">Optional.</p>
+<input type="file" id="validation-summary" name="validation_summary" accept=".pdf,.doc,.docx" aria-describedby="validation-summary-hint">
+</div>
+</div>
+</fieldset>
+<fieldset class="section" id="sec-security">
+<legend><span class="num">6.</span> Information security and privacy</legend>
+<p class="intro">Describe security certifications, privacy compliance and where data is stored.</p>
+<div class="grid">
+<fieldset class="group wide">
+<legend>Current certifications and attestations</legend>
+
+<div class="options">
+<label class="opt" for="security-certs-iso27001"><input type="checkbox" id="security-certs-iso27001" name="security_certs" value="iso27001"> ISO/IEC 27001</label>
+<label class="opt" for="security-certs-iso27701"><input type="checkbox" id="security-certs-iso27701" name="security_certs" value="iso27701"> ISO/IEC 27701</label>
+<label class="opt" for="security-certs-soc2-1"><input type="checkbox" id="security-certs-soc2-1" name="security_certs" value="soc2_1"> SOC 2 Type I</label>
+<label class="opt" for="security-certs-soc2-2"><input type="checkbox" id="security-certs-soc2-2" name="security_certs" value="soc2_2"> SOC 2 Type II</label>
+<label class="opt" for="security-certs-hitrust"><input type="checkbox" id="security-certs-hitrust" name="security_certs" value="hitrust"> HITRUST</label>
+<label class="opt" for="security-certs-cyber-essentials"><input type="checkbox" id="security-certs-cyber-essentials" name="security_certs" value="cyber_essentials"> Cyber Essentials</label>
+<label class="opt" for="security-certs-none"><input type="checkbox" id="security-certs-none" name="security_certs" value="none"> None</label>
+</div>
+</fieldset>
+<div class="field">
+<label for="cert-expiry">Expiry date of the main certificate</label>
+
+<input type="date" id="cert-expiry" name="cert_expiry">
+</div>
+<div class="field">
+<label for="pentest-date">Date of last independent penetration test</label>
+
+<input type="date" id="pentest-date" name="pentest_date">
+</div>
+<fieldset class="group yesno wide">
+<legend>Does the company process personal data of people in the EU or EEA and comply with the GDPR?<span class="req" aria-hidden="true"> *</span></legend>
+
+<div class="options">
+<label class="opt" for="gdpr-yes"><input type="radio" id="gdpr-yes" name="gdpr" value="yes" required> Yes</label>
+<label class="opt" for="gdpr-no"><input type="radio" id="gdpr-no" name="gdpr" value="no" required> No</label>
+</div>
+<div class="followup" data-depends-on="gdpr" data-depends-value="yes" hidden>
+<div class="field">
+<label for="gdpr-detail">If yes, describe the legal basis for processing and how data subject requests are handled<span class="req" aria-hidden="true"> *</span></label>
+<textarea id="gdpr-detail" name="gdpr_detail" rows="4" disabled data-req></textarea>
+</div>
+</div>
+</fieldset>
+<div class="field">
+<label for="dpo-name">Data protection officer or privacy lead</label>
+
+<input type="text" id="dpo-name" name="dpo_name">
+</div>
+<fieldset class="group yesno wide">
+<legend>Does the company handle protected health information subject to HIPAA?</legend>
+
+<div class="options">
+<label class="opt" for="hipaa-yes"><input type="radio" id="hipaa-yes" name="hipaa" value="yes"> Yes</label>
+<label class="opt" for="hipaa-no"><input type="radio" id="hipaa-no" name="hipaa" value="no"> No</label>
+</div>
+<div class="followup" data-depends-on="hipaa" data-depends-value="yes" hidden>
+<div class="field">
+<label for="hipaa-detail">If yes, describe the safeguards and whether business associate agreements are in place<span class="req" aria-hidden="true"> *</span></label>
+<textarea id="hipaa-detail" name="hipaa_detail" rows="4" disabled data-req></textarea>
+</div>
+</div>
+</fieldset>
+<fieldset class="group yesno wide">
+<legend>Has the company had a personal data breach or serious security incident in the last five years?<span class="req" aria-hidden="true"> *</span></legend>
+
+<div class="options">
+<label class="opt" for="breach-history-yes"><input type="radio" id="breach-history-yes" name="breach_history" value="yes" required> Yes</label>
+<label class="opt" for="breach-history-no"><input type="radio" id="breach-history-no" name="breach_history" value="no" required> No</label>
+</div>
+<div class="followup" data-depends-on="breach_history" data-depends-value="yes" hidden>
+<div class="field">
+<label for="breach-history-detail">If yes, describe each incident, its impact, whether it was reported and the corrective actions<span class="req" aria-hidden="true"> *</span></label>
+<textarea id="breach-history-detail" name="breach_history_detail" rows="4" disabled data-req></textarea>
+</div>
+</div>
+</fieldset>
+<div class="field">
+<label for="breach-count">Number of reportable incidents in the last five years</label>
+
+<input type="number" id="breach-count" name="breach_count" min="0" step="1">
+</div>
+<fieldset class="group wide" data-required-group>
+<legend>Where is customer data stored?<span class="req" aria-hidden="true"> *</span></legend>
+
+<div class="options">
+<label class="opt" for="data-location-eu"><input type="checkbox" id="data-location-eu" name="data_location" value="eu"> European Union or EEA</label>
+<label class="opt" for="data-location-uk"><input type="checkbox" id="data-location-uk" name="data_location" value="uk"> United Kingdom</label>
+<label class="opt" for="data-location-us"><input type="checkbox" id="data-location-us" name="data_location" value="us"> United States</label>
+<label class="opt" for="data-location-ca"><input type="checkbox" id="data-location-ca" name="data_location" value="ca"> Canada</label>
+<label class="opt" for="data-location-apac"><input type="checkbox" id="data-location-apac" name="data_location" value="apac"> Asia-Pacific</label>
+<label class="opt" for="data-location-other"><input type="checkbox" id="data-location-other" name="data_location" value="other"> Other</label>
+</div>
+</fieldset>
+<div class="field">
+<label for="hosting-model">Hosting model<span class="req" aria-hidden="true"> *</span></label>
+
+<select id="hosting-model" name="hosting_model" required><option value="">Select...</option><option value="Own data centres">Own data centres</option><option value="Private cloud">Private cloud</option><option value="Public cloud">Public cloud</option><option value="Hybrid">Hybrid</option><option value="Third-party hosted">Third-party hosted</option></select>
+</div>
+<div class="field">
+<label for="transfer-mechanism">Mechanism for transfers of personal data outside the EU or EEA</label>
+
+<select id="transfer-mechanism" name="transfer_mechanism"><option value="">Select...</option><option value="Not applicable">Not applicable</option><option value="Standard contractual clauses">Standard contractual clauses</option><option value="Adequacy decision">Adequacy decision</option><option value="Binding corporate rules">Binding corporate rules</option><option value="Other">Other</option></select>
+</div>
+<div class="field">
+<label for="data-retention-years">Default data retention period (years)</label>
+
+<input type="number" id="data-retention-years" name="data_retention_years" min="0" step="1">
+</div>
+<div class="field wide">
+<label for="security-certificate">Security certificates or audit reports</label>
+<p class="hint" id="security-certificate-hint">PDF only. You can attach more than one file.</p>
+<input type="file" id="security-certificate" name="security_certificate" accept=".pdf" multiple aria-describedby="security-certificate-hint">
+</div>
+</div>
+</fieldset>
+<fieldset class="section" id="sec-subcontractors">
+<legend><span class="num">7.</span> Subcontractors</legend>
+<p class="intro">Tell us whether work for Tessaril Pharmaceuticals would be passed to third parties.</p>
+<div class="grid">
+<fieldset class="group yesno wide">
+<legend>Do you use subcontractors for any of the services?<span class="req" aria-hidden="true"> *</span></legend>
+
+<div class="options">
+<label class="opt" for="uses-subcontractors-yes"><input type="radio" id="uses-subcontractors-yes" name="uses_subcontractors" value="yes" required> Yes</label>
+<label class="opt" for="uses-subcontractors-no"><input type="radio" id="uses-subcontractors-no" name="uses_subcontractors" value="no" required> No</label>
+</div>
+<div class="followup" data-depends-on="uses_subcontractors" data-depends-value="yes" hidden>
+<div class="field">
+<label for="uses-subcontractors-detail">If yes, describe which activities are subcontracted and why<span class="req" aria-hidden="true"> *</span></label>
+<textarea id="uses-subcontractors-detail" name="uses_subcontractors_detail" rows="4" disabled data-req></textarea>
+</div>
+</div>
+</fieldset>
+<div class="repeatable-block wide">
+<div class="table-wrap">
+<table class="repeatable" id="tbl-subcontractors" data-key="subcontractors" data-initial="1">
+<caption>Subcontractors</caption>
+<thead><tr><th scope="col" class="col-num">No.</th><th scope="col">Subcontractor</th><th scope="col">Service provided</th><th scope="col">Country</th><th scope="col">Last audited</th><th scope="col">Quality agreement in place</th><th scope="col" class="col-actions"><span class="sr-only">Actions</span></th></tr></thead>
+<tbody></tbody>
+</table>
+<template id="tpl-subcontractors">
+<tr><td class="col-num"><span class="rownum"></span></td><td><label class="sr-only" for="subcontractors-{i}-name">Subcontractor</label><input type="text" id="subcontractors-{i}-name" name="subcontractors[{i}][name]"></td><td><label class="sr-only" for="subcontractors-{i}-service">Service provided</label><input type="text" id="subcontractors-{i}-service" name="subcontractors[{i}][service]"></td><td><label class="sr-only" for="subcontractors-{i}-country">Country</label><input type="text" id="subcontractors-{i}-country" name="subcontractors[{i}][country]"></td><td><label class="sr-only" for="subcontractors-{i}-last-audit">Last audited</label><input type="date" id="subcontractors-{i}-last-audit" name="subcontractors[{i}][last_audit]"></td><td class="center"><label class="sr-only" for="subcontractors-{i}-quality-agreement">Quality agreement in place</label><input type="checkbox" id="subcontractors-{i}-quality-agreement" name="subcontractors[{i}][quality_agreement]" value="yes"></td><td class="col-actions"><button type="button" class="btn small" data-remove-row aria-label="Remove this row">Remove</button></td></tr>
+</template>
+</div>
+
+<p><button type="button" class="btn secondary" data-add-row="subcontractors">Add subcontractor</button></p>
+</div>
+<div class="field">
+<label for="subcontractor-qualification">How subcontractors are qualified</label>
+
+<select id="subcontractor-qualification" name="subcontractor_qualification"><option value="">Select...</option><option value="Audit before engagement">Audit before engagement</option><option value="Questionnaire and document review">Questionnaire and document review</option><option value="Existing relationship only">Existing relationship only</option><option value="No formal process">No formal process</option></select>
+</div>
+<fieldset class="group yesno wide">
+<legend>Are any subcontractors located outside the EU or EEA?</legend>
+
+<div class="options">
+<label class="opt" for="subcontractors-outside-eu-yes"><input type="radio" id="subcontractors-outside-eu-yes" name="subcontractors_outside_eu" value="yes"> Yes</label>
+<label class="opt" for="subcontractors-outside-eu-no"><input type="radio" id="subcontractors-outside-eu-no" name="subcontractors_outside_eu" value="no"> No</label>
+</div>
+<div class="followup" data-depends-on="subcontractors_outside_eu" data-depends-value="yes" hidden>
+<div class="field">
+<label for="subcontractors-outside-eu-detail">If yes, list the countries and the safeguards in place<span class="req" aria-hidden="true"> *</span></label>
+<textarea id="subcontractors-outside-eu-detail" name="subcontractors_outside_eu_detail" rows="4" disabled data-req></textarea>
+</div>
+</div>
+</fieldset>
+<div class="field wide">
+<label for="subcontractor-oversight">Describe how you oversee subcontractor performance and quality</label>
+
+<textarea id="subcontractor-oversight" name="subcontractor_oversight" rows="4"></textarea>
+</div>
+</div>
+</fieldset>
+<fieldset class="section" id="sec-continuity">
+<legend><span class="num">8.</span> Business continuity</legend>
+<p class="intro">Describe how you keep services running during an incident.</p>
+<div class="grid">
+<fieldset class="group yesno wide">
+<legend>Is there a documented business continuity plan?<span class="req" aria-hidden="true"> *</span></legend>
+
+<div class="options">
+<label class="opt" for="bcp-exists-yes"><input type="radio" id="bcp-exists-yes" name="bcp_exists" value="yes" required> Yes</label>
+<label class="opt" for="bcp-exists-no"><input type="radio" id="bcp-exists-no" name="bcp_exists" value="no" required> No</label>
+</div>
+<div class="followup" data-depends-on="bcp_exists" data-depends-value="yes" hidden>
+<div class="field">
+<label for="bcp-exists-detail">If yes, describe its scope and who approves it<span class="req" aria-hidden="true"> *</span></label>
+<textarea id="bcp-exists-detail" name="bcp_exists_detail" rows="4" disabled data-req></textarea>
+</div>
+</div>
+</fieldset>
+<div class="field">
+<label for="bcp-last-test">Date the plan was last tested</label>
+
+<input type="date" id="bcp-last-test" name="bcp_last_test">
+</div>
+<div class="field">
+<label for="rto-hours">Recovery time objective (hours)</label>
+
+<input type="number" id="rto-hours" name="rto_hours" min="0" step="1">
+</div>
+<div class="field">
+<label for="rpo-hours">Recovery point objective (hours)</label>
+
+<input type="number" id="rpo-hours" name="rpo_hours" min="0" step="1">
+</div>
+<div class="field">
+<label for="backup-frequency">Backup frequency</label>
+
+<select id="backup-frequency" name="backup_frequency"><option value="">Select...</option><option value="Continuous">Continuous</option><option value="Hourly">Hourly</option><option value="Daily">Daily</option><option value="Weekly">Weekly</option></select>
+</div>
+<fieldset class="group yesno wide">
+<legend>Is there an alternative site or failover environment?</legend>
+
+<div class="options">
+<label class="opt" for="dr-site-yes"><input type="radio" id="dr-site-yes" name="dr_site" value="yes"> Yes</label>
+<label class="opt" for="dr-site-no"><input type="radio" id="dr-site-no" name="dr_site" value="no"> No</label>
+</div>
+<div class="followup" data-depends-on="dr_site" data-depends-value="yes" hidden>
+<div class="field">
+<label for="dr-site-detail">If yes, give its location and describe how it is kept ready<span class="req" aria-hidden="true"> *</span></label>
+<textarea id="dr-site-detail" name="dr_site_detail" rows="4" disabled data-req></textarea>
+</div>
+</div>
+</fieldset>
+<fieldset class="group yesno wide">
+<legend>Has a major service disruption occurred in the last three years?</legend>
+
+<div class="options">
+<label class="opt" for="disruption-history-yes"><input type="radio" id="disruption-history-yes" name="disruption_history" value="yes"> Yes</label>
+<label class="opt" for="disruption-history-no"><input type="radio" id="disruption-history-no" name="disruption_history" value="no"> No</label>
+</div>
+<div class="followup" data-depends-on="disruption_history" data-depends-value="yes" hidden>
+<div class="field">
+<label for="disruption-history-detail">If yes, describe what happened and what changed afterwards<span class="req" aria-hidden="true"> *</span></label>
+<textarea id="disruption-history-detail" name="disruption_history_detail" rows="4" disabled data-req></textarea>
+</div>
+</div>
+</fieldset>
+<div class="field wide">
+<label for="bcp-summary">Summary of the continuity arrangements for staff, premises and systems</label>
+
+<textarea id="bcp-summary" name="bcp_summary" rows="5"></textarea>
+</div>
+<div class="field wide">
+<label for="bcp-document">Business continuity plan (summary)</label>
+
+<input type="file" id="bcp-document" name="bcp_document" accept=".pdf,.doc,.docx">
+</div>
+</div>
+</fieldset>
+<fieldset class="section" id="sec-financial">
+<legend><span class="num">9.</span> Financial stability</legend>
+<p class="intro">We use this information to assess the risk of contracting with your company.</p>
+<div class="grid">
+<div class="field">
+<label for="revenue-band">Annual revenue band<span class="req" aria-hidden="true"> *</span></label>
+
+<select id="revenue-band" name="revenue_band" required><option value="">Select...</option><option value="Under 1 million">Under 1 million</option><option value="1 to 5 million">1 to 5 million</option><option value="5 to 25 million">5 to 25 million</option><option value="25 to 100 million">25 to 100 million</option><option value="Over 100 million">Over 100 million</option></select>
+</div>
+<div class="field">
+<label for="revenue-last-year">Revenue in the last financial year</label>
+
+<input type="number" id="revenue-last-year" name="revenue_last_year" min="0" step="1000">
+</div>
+<div class="field">
+<label for="revenue-currency">Reporting currency</label>
+
+<select id="revenue-currency" name="revenue_currency"><option value="">Select...</option><option value="EUR">EUR</option><option value="USD">USD</option><option value="GBP">GBP</option><option value="SEK">SEK</option><option value="CHF">CHF</option></select>
+</div>
+<div class="field">
+<label for="fiscal-year-end">Financial year end</label>
+
+<input type="month" id="fiscal-year-end" name="fiscal_year_end">
+</div>
+<fieldset class="group yesno wide">
+<legend>Was the company profitable in the last financial year?<span class="req" aria-hidden="true"> *</span></legend>
+
+<div class="options">
+<label class="opt" for="profitable-yes"><input type="radio" id="profitable-yes" name="profitable" value="yes" required> Yes</label>
+<label class="opt" for="profitable-no"><input type="radio" id="profitable-no" name="profitable" value="no" required> No</label>
+</div>
+
+</fieldset>
+<fieldset class="group yesno wide">
+<legend>Are the annual accounts audited by an external auditor?</legend>
+
+<div class="options">
+<label class="opt" for="audited-accounts-yes"><input type="radio" id="audited-accounts-yes" name="audited_accounts" value="yes"> Yes</label>
+<label class="opt" for="audited-accounts-no"><input type="radio" id="audited-accounts-no" name="audited_accounts" value="no"> No</label>
+</div>
+<div class="followup" data-depends-on="audited_accounts" data-depends-value="yes" hidden>
+<div class="field">
+<label for="audited-accounts-detail">If yes, name the auditor<span class="req" aria-hidden="true"> *</span></label>
+<input type="text" id="audited-accounts-detail" name="audited_accounts_detail" disabled data-req>
+</div>
+</div>
+</fieldset>
+<fieldset class="group yesno wide">
+<legend>Has the company, or its parent, been subject to insolvency, restructuring or bankruptcy proceedings in the last ten years?<span class="req" aria-hidden="true"> *</span></legend>
+
+<div class="options">
+<label class="opt" for="insolvency-yes"><input type="radio" id="insolvency-yes" name="insolvency" value="yes" required> Yes</label>
+<label class="opt" for="insolvency-no"><input type="radio" id="insolvency-no" name="insolvency" value="no" required> No</label>
+</div>
+<div class="followup" data-depends-on="insolvency" data-depends-value="yes" hidden>
+<div class="field">
+<label for="insolvency-detail">If yes, describe the circumstances and the outcome<span class="req" aria-hidden="true"> *</span></label>
+<textarea id="insolvency-detail" name="insolvency_detail" rows="4" disabled data-req></textarea>
+</div>
+</div>
+</fieldset>
+<div class="field">
+<label for="credit-rating">Credit rating (if available)</label>
+
+<input type="text" id="credit-rating" name="credit_rating">
+</div>
+<div class="field">
+<label for="client-concentration">Share of revenue from the largest client (%)</label>
+
+<input type="number" id="client-concentration" name="client_concentration" min="0" max="100" step="1">
+</div>
+<div class="field wide">
+<label for="financial-statements">Latest annual financial statements</label>
+
+<input type="file" id="financial-statements" name="financial_statements" accept=".pdf,.xls,.xlsx" multiple>
+</div>
+</div>
+</fieldset>
+<fieldset class="section" id="sec-insurance">
+<legend><span class="num">10.</span> Insurance</legend>
+<p class="intro">Give the details of the insurance that would apply to the services.</p>
+<div class="grid">
+<fieldset class="group wide" data-required-group>
+<legend>Insurance policies in force<span class="req" aria-hidden="true"> *</span></legend>
+
+<div class="options">
+<label class="opt" for="insurance-types-professional-indemnity"><input type="checkbox" id="insurance-types-professional-indemnity" name="insurance_types" value="professional_indemnity"> Professional indemnity</label>
+<label class="opt" for="insurance-types-clinical-trials"><input type="checkbox" id="insurance-types-clinical-trials" name="insurance_types" value="clinical_trials"> Clinical trials liability</label>
+<label class="opt" for="insurance-types-product"><input type="checkbox" id="insurance-types-product" name="insurance_types" value="product"> Product liability</label>
+<label class="opt" for="insurance-types-cyber"><input type="checkbox" id="insurance-types-cyber" name="insurance_types" value="cyber"> Cyber liability</label>
+<label class="opt" for="insurance-types-employers"><input type="checkbox" id="insurance-types-employers" name="insurance_types" value="employers"> Employer's liability</label>
+<label class="opt" for="insurance-types-general"><input type="checkbox" id="insurance-types-general" name="insurance_types" value="general"> General liability</label>
+</div>
+</fieldset>
+<div class="field">
+<label for="insurer-name">Main insurer<span class="req" aria-hidden="true"> *</span></label>
+
+<input type="text" id="insurer-name" name="insurer_name" required>
+</div>
+<div class="field">
+<label for="policy-number">Policy number</label>
+
+<input type="text" id="policy-number" name="policy_number">
+</div>
+<div class="field">
+<label for="coverage-amount">Cover per claim<span class="req" aria-hidden="true"> *</span></label>
+
+<input type="number" id="coverage-amount" name="coverage_amount" required min="0" step="1000">
+</div>
+<div class="field">
+<label for="coverage-currency">Currency of cover</label>
+
+<select id="coverage-currency" name="coverage_currency"><option value="">Select...</option><option value="EUR">EUR</option><option value="USD">USD</option><option value="GBP">GBP</option><option value="SEK">SEK</option><option value="CHF">CHF</option></select>
+</div>
+<div class="field">
+<label for="policy-expiry">Policy expiry date<span class="req" aria-hidden="true"> *</span></label>
+
+<input type="date" id="policy-expiry" name="policy_expiry" required>
+</div>
+<fieldset class="group yesno wide">
+<legend>Have any claims been made under these policies in the last five years?</legend>
+
+<div class="options">
+<label class="opt" for="claims-history-yes"><input type="radio" id="claims-history-yes" name="claims_history" value="yes"> Yes</label>
+<label class="opt" for="claims-history-no"><input type="radio" id="claims-history-no" name="claims_history" value="no"> No</label>
+</div>
+<div class="followup" data-depends-on="claims_history" data-depends-value="yes" hidden>
+<div class="field">
+<label for="claims-history-detail">If yes, describe the claims and their outcome<span class="req" aria-hidden="true"> *</span></label>
+<textarea id="claims-history-detail" name="claims_history_detail" rows="4" disabled data-req></textarea>
+</div>
+</div>
+</fieldset>
+<div class="field wide">
+<label for="insurance-certificate">Certificate of insurance</label>
+
+<input type="file" id="insurance-certificate" name="insurance_certificate" accept=".pdf,.jpg,.png">
+</div>
+</div>
+</fieldset>
+<fieldset class="section" id="sec-coi">
+<legend><span class="num">11.</span> Conflicts of interest</legend>
+<p class="intro">Tell us about any interests that could affect your independence or impartiality.</p>
+<div class="grid">
+<fieldset class="group yesno wide">
+<legend>Does the company have a written conflict of interest policy?<span class="req" aria-hidden="true"> *</span></legend>
+
+<div class="options">
+<label class="opt" for="coi-policy-yes"><input type="radio" id="coi-policy-yes" name="coi_policy" value="yes" required> Yes</label>
+<label class="opt" for="coi-policy-no"><input type="radio" id="coi-policy-no" name="coi_policy" value="no" required> No</label>
+</div>
+<div class="followup" data-depends-on="coi_policy" data-depends-value="yes" hidden>
+<div class="field">
+<label for="coi-policy-detail">If yes, describe how staff declare conflicts and how they are managed<span class="req" aria-hidden="true"> *</span></label>
+<textarea id="coi-policy-detail" name="coi_policy_detail" rows="4" disabled data-req></textarea>
+</div>
+</div>
+</fieldset>
+<fieldset class="group yesno wide">
+<legend>Does the company or any member of its staff hold a financial or other interest in Tessaril Pharmaceuticals or in its competitors?<span class="req" aria-hidden="true"> *</span></legend>
+
+<div class="options">
+<label class="opt" for="coi-sponsor-yes"><input type="radio" id="coi-sponsor-yes" name="coi_sponsor" value="yes" required> Yes</label>
+<label class="opt" for="coi-sponsor-no"><input type="radio" id="coi-sponsor-no" name="coi_sponsor" value="no" required> No</label>
+</div>
+<div class="followup" data-depends-on="coi_sponsor" data-depends-value="yes" hidden>
+<div class="field">
+<label for="coi-sponsor-detail">If yes, describe the interest and how it is managed<span class="req" aria-hidden="true"> *</span></label>
+<textarea id="coi-sponsor-detail" name="coi_sponsor_detail" rows="4" disabled data-req></textarea>
+</div>
+</div>
+</fieldset>
+<fieldset class="group yesno wide">
+<legend>Do you work for other clients on products that compete with Tessaril Pharmaceuticals products?</legend>
+
+<div class="options">
+<label class="opt" for="competing-clients-yes"><input type="radio" id="competing-clients-yes" name="competing_clients" value="yes"> Yes</label>
+<label class="opt" for="competing-clients-no"><input type="radio" id="competing-clients-no" name="competing_clients" value="no"> No</label>
+</div>
+<div class="followup" data-depends-on="competing_clients" data-depends-value="yes" hidden>
+<div class="field">
+<label for="competing-clients-detail">If yes, describe how information is kept separate<span class="req" aria-hidden="true"> *</span></label>
+<textarea id="competing-clients-detail" name="competing_clients_detail" rows="4" disabled data-req></textarea>
+</div>
+</div>
+</fieldset>
+<fieldset class="group yesno wide">
+<legend>Has the company, or any staff who would work on our studies, been debarred or excluded from regulated work, for example under FDA debarment or OIG exclusion lists?<span class="req" aria-hidden="true"> *</span></legend>
+
+<div class="options">
+<label class="opt" for="debarment-yes"><input type="radio" id="debarment-yes" name="debarment" value="yes" required> Yes</label>
+<label class="opt" for="debarment-no"><input type="radio" id="debarment-no" name="debarment" value="no" required> No</label>
+</div>
+<div class="followup" data-depends-on="debarment" data-depends-value="yes" hidden>
+<div class="field">
+<label for="debarment-detail">If yes, give details<span class="req" aria-hidden="true"> *</span></label>
+<textarea id="debarment-detail" name="debarment_detail" rows="4" disabled data-req></textarea>
+</div>
+</div>
+</fieldset>
+<div class="field wide">
+<label for="coi-comments">Additional comments on conflicts of interest</label>
+
+<textarea id="coi-comments" name="coi_comments" rows="4"></textarea>
+</div>
+</div>
+</fieldset>
+<fieldset class="section" id="sec-references">
+<legend><span class="num">12.</span> References</legend>
+<p class="intro">Provide at least one client reference for similar work.</p>
+<div class="grid">
+<fieldset class="subsection wide">
+<legend>Reference 1</legend>
+<div class="grid">
+<div class="field">
+<label for="ref1-company">Client company<span class="req" aria-hidden="true"> *</span></label>
+
+<input type="text" id="ref1-company" name="ref1_company" required autocomplete="off">
+</div>
+<div class="field">
+<label for="ref1-contact">Contact person<span class="req" aria-hidden="true"> *</span></label>
+
+<input type="text" id="ref1-contact" name="ref1_contact" required>
+</div>
+<div class="field">
+<label for="ref1-email">Contact email<span class="req" aria-hidden="true"> *</span></label>
+
+<input type="email" id="ref1-email" name="ref1_email" required>
+</div>
+<div class="field">
+<label for="ref1-phone">Contact telephone</label>
+
+<input type="tel" id="ref1-phone" name="ref1_phone">
+</div>
+<div class="field">
+<label for="ref1-year">Year the work was completed</label>
+
+<input type="number" id="ref1-year" name="ref1_year" min="1990" max="2100" step="1">
+</div>
+<div class="field">
+<label for="ref1-service">Type of service</label>
+
+<select id="ref1-service" name="ref1_service"><option value="">Select...</option><option value="Clinical operations">Clinical operations</option><option value="Data management">Data management</option><option value="Regulatory affairs">Regulatory affairs</option><option value="Pharmacovigilance">Pharmacovigilance</option><option value="Quality assurance">Quality assurance</option><option value="Other">Other</option></select>
+</div>
+<div class="field wide">
+<label for="ref1-description">Brief description of the work</label>
+
+<textarea id="ref1-description" name="ref1_description" rows="3"></textarea>
+</div>
+<div class="field check wide">
+<input type="checkbox" id="ref1-permission" name="ref1_permission" value="yes">
+<label for="ref1-permission">We confirm this client has agreed to be contacted by Tessaril Pharmaceuticals</label>
+</div>
+</div>
+</fieldset>
+<fieldset class="subsection wide">
+<legend>Reference 2 (optional)</legend>
+<div class="grid">
+<div class="field">
+<label for="ref2-company">Client company</label>
+
+<input type="text" id="ref2-company" name="ref2_company" autocomplete="off">
+</div>
+<div class="field">
+<label for="ref2-contact">Contact person</label>
+
+<input type="text" id="ref2-contact" name="ref2_contact">
+</div>
+<div class="field">
+<label for="ref2-email">Contact email</label>
+
+<input type="email" id="ref2-email" name="ref2_email">
+</div>
+<div class="field">
+<label for="ref2-phone">Contact telephone</label>
+
+<input type="tel" id="ref2-phone" name="ref2_phone">
+</div>
+<div class="field">
+<label for="ref2-year">Year the work was completed</label>
+
+<input type="number" id="ref2-year" name="ref2_year" min="1990" max="2100" step="1">
+</div>
+<div class="field">
+<label for="ref2-service">Type of service</label>
+
+<select id="ref2-service" name="ref2_service"><option value="">Select...</option><option value="Clinical operations">Clinical operations</option><option value="Data management">Data management</option><option value="Regulatory affairs">Regulatory affairs</option><option value="Pharmacovigilance">Pharmacovigilance</option><option value="Quality assurance">Quality assurance</option><option value="Other">Other</option></select>
+</div>
+<div class="field wide">
+<label for="ref2-description">Brief description of the work</label>
+
+<textarea id="ref2-description" name="ref2_description" rows="3"></textarea>
+</div>
+<div class="field check wide">
+<input type="checkbox" id="ref2-permission" name="ref2_permission" value="yes">
+<label for="ref2-permission">We confirm this client has agreed to be contacted by Tessaril Pharmaceuticals</label>
+</div>
+</div>
+</fieldset>
+</div>
+</fieldset>
+<fieldset class="section" id="sec-signoff">
+<legend><span class="num">13.</span> Declaration and sign-off</legend>
+<p class="intro">The declaration must be completed by an authorised representative of the company.</p>
+<div class="grid">
+<p class="declaration wide">I declare that the information in this questionnaire is complete and correct to the best of my knowledge. I understand that Tessaril Pharmaceuticals may verify the answers through an audit, and that I must tell Tessaril Pharmaceuticals if any answer stops being accurate.</p>
+<div class="field check wide">
+<input type="checkbox" id="declaration-accepted" name="declaration_accepted" value="yes" required>
+<label for="declaration-accepted">I have read and agree to the declaration above<span class="req" aria-hidden="true"> *</span></label>
+</div>
+<div class="field">
+<label for="declarant-name">Name of authorised representative<span class="req" aria-hidden="true"> *</span></label>
+
+<input type="text" id="declarant-name" name="declarant_name" required autocomplete="name">
+</div>
+<div class="field">
+<label for="declarant-title">Job title<span class="req" aria-hidden="true"> *</span></label>
+
+<input type="text" id="declarant-title" name="declarant_title" required autocomplete="organization-title">
+</div>
+<div class="field">
+<label for="declarant-email">Email</label>
+
+<input type="email" id="declarant-email" name="declarant_email" autocomplete="email">
+</div>
+<div class="field">
+<label for="declaration-date">Date<span class="req" aria-hidden="true"> *</span></label>
+
+<input type="date" id="declaration-date" name="declaration_date" required>
+</div>
+<div class="field">
+<label for="signature">Typed signature (full name)<span class="req" aria-hidden="true"> *</span></label>
+
+<input type="text" id="signature" name="signature" required>
+</div>
+<div class="field wide">
+<label for="signed-copy">Signed copy of the declaration</label>
+<p class="hint" id="signed-copy-hint">Optional. Scan or photograph of the signed page.</p>
+<input type="file" id="signed-copy" name="signed_copy" accept=".pdf,.jpg,.png" aria-describedby="signed-copy-hint">
+</div>
+</div>
+</fieldset>
+<div class="actions">
+<button type="submit" class="btn primary" id="submit-btn">Submit questionnaire</button>
+<button type="reset" class="btn secondary" id="reset-btn">Clear form</button>
+</div>
+</form>
+</div>
+<section id="summary" class="summary" aria-labelledby="summary-title" hidden>
+<h2 id="summary-title" tabindex="-1">Summary of your answers</h2>
+<p id="summary-note" class="summary-note"></p>
+<div id="summary-body"></div>
+<div class="actions no-print">
+<button type="button" class="btn primary" id="back-btn">Back to the form</button>
+<button type="button" class="btn secondary" id="print-btn">Print summary</button>
+</div>
+</section>
+</main>
+<footer class="site-footer">
+<div class="page">
+<p>Fictional test form. Tessaril Pharmaceuticals is not a real company and any resemblance to a real organisation is unintentional. No data is collected, stored or transmitted.</p>
+</div>
+</footer>
+</body>
+</html>
